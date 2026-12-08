@@ -4,6 +4,16 @@ Representation-first, endpoint-specific, robustness-tested pathway-level multi-o
 
 This repository contains the analysis scripts used to generate the AIDO-Multi-Omics-I-4.0 evidence package for the NARGAB-oriented manuscript draft.
 
+## Related exploratory breast cancer analysis — reproducibility scope (2026-12-08)
+
+This repository's existing multi-cohort benchmark is distinct from the related exploratory breast cancer biological-process analysis. The scripts listed below must not be represented as an exact replay of that separate analysis.
+
+For the related analysis, joint Benjamini–Hochberg (BH) adjustment across a defined family of 100 biological process–endpoint tests retained two associations with overall survival (OS). These are exploratory statistical associations, not independently validated prognostic biomarkers. The adjustment applies to the specified test family, not every historical representation or model-selection search, and does not correct outcome-conditioned selection or data leakage.
+
+The related analysis does not establish validated incremental predictive benefit from adding copy-number or mutation information to gene expression. External transportability and statistical association must be distinguished from clinical prediction.
+
+Separate replay scripts and required inputs are not released in this update. The existing repository is not a standalone executable reproduction of the related analysis. No patient-level data or identifiers are included by this documentation update.
+
 ## Study concept
 
 The analysis does **not** assume that multi-omics integration is automatically better than gene expression alone. Instead, it compares matched pathway-level representations:
